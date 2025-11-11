@@ -1,0 +1,2 @@
+# Python dependencies for parking lot system
+pytest>=7.4.0
